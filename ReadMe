@@ -1,0 +1,108 @@
+# 💬 Real-Time Chat Application  
+A real-time messaging app built using **React, Node.js, Socket.io, and MongoDB**.  
+Includes authentication, chat rooms, group chat, online status & instant messaging.
+
+---
+
+## 🚀 Features
+- ⚡ Real-time messages using Socket.io  
+- 👤 User Authentication (Node + JWT)  
+- 💬 One-to-one & group chat  
+- 🟢 Online Status Indicator  
+- 📜 Chat history (MongoDB)  
+- 🔐 Encrypted passwords  
+- 🎨 Modern clean UI  
+
+---
+
+## 🛠️ Tech Stack
+### Frontend:
+- React.js  
+- Axios  
+- Socket.io-client  
+
+### Backend:
+- Node.js  
+- Express.js  
+- Socket.io  
+- MongoDB (Mongoose)  
+- JWT Authentication  
+
+---
+
+## 📁 Folder Structure
+```
+RealTimeChat/
+│– backend/
+│   │– index.js
+│   │– routes/
+│   │– models/
+│   │– controllers/
+│   └– package.json
+│– frontend/
+│   │– src/
+│   └– package.json
+└– README.md
+```
+
+---
+
+## 🔧 Setup Instructions
+
+### 1️⃣ Backend Setup
+```bash
+cd backend
+npm install
+```
+
+➡️ Add your **MongoDB URL** inside `index.js`:
+
+```js
+mongoose.connect("YOUR_MONGODB_URL_HERE")
+```
+
+Start backend:
+```bash
+node index.js
+```
+
+---
+
+### 2️⃣ Frontend Setup
+```bash
+cd frontend
+npm install
+npm start
+```
+
+---
+
+## 🖧 Socket.io Events
+- `user_connected`
+- `send_message`
+- `receive_message`
+- `typing`
+- `online_users`
+
+---
+
+## 📸 Screenshots (Add your own)
+- Login Page  
+- Chat Room  
+- Group Chat  
+
+---
+
+## 📤 Deployment
+- Backend → Render / Railway  
+- Frontend → Vercel / Netlify  
+
+---
+
+## 📄 License
+MIT License
+
+---
+
+## 👤 Author  
+Your Name  
